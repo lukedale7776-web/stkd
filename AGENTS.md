@@ -41,7 +41,7 @@ CLI integration tests live in `crates/stkd-cli/tests/` and drive the real `gt` b
 - Auth and token storage (`crates/*/src/auth.rs`): changes need maintainer review.
 - `Cargo.lock`: only change it when your PR adds or bumps a dependency it needs.
 - README claims and install instructions: open an issue instead of editing them.
-- Security problems: report privately through GitHub's private vulnerability reporting (Security tab) or as described in `SECURITY.md`, never in a public issue or PR.
+- Security problems: never open a public issue or PR. Report them privately from the repository's **Security** tab, then **Report a vulnerability**.
 
 ## Picking work
 
